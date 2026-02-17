@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    width: 270px;
+    font-family: "Comic Sans MS", "Comic Sans", cursive, sans-serif;
+}
+
+h2{
+    text-align: center;
+    font-size: 18px;
+}
+
+#btn-analyze{
+    display: block;
+    font-family: "Comic Sans MS", "Comic Sans", cursive, sans-serif;
+    font-size: 18px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 15px;
+}
+
+.analyze-block{
+    width: 100%;
+    height: 200px;
+    background-color: red;
+}
